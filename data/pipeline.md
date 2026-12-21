@@ -3856,4 +3856,56 @@
 - [ ] https://jobs.lever.co/pigment/88f179ca-b73b-4143-8d06-ed47300b53d7 | Pigment | Senior Product Manager (DataFetch)
 - [ ] https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9 | Supabase | Platform Engineer - Database 
 
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8501626 | Intercom | Senior AI Deployment Consultant
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8416797 | Intercom | Senior Forward Deployed Data Scientist
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8437896 | Intercom | Staff Forward Deployed Product Manager 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507447008 | Anthropic | Applied AI Architect, Cyber
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515203008 | Anthropic | Applied AI Architect, Cyber Partnerships
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507949008 | Anthropic | Applied AI Architect,Cybersecurity
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5502013008 | Anthropic | Applied AI Architect, Industries
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | Anthropic | Associate Applied AI, Rotational Program
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515771008 | Anthropic | Finance Systems Integration Engineer
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5510700008 | Anthropic | Infrastructure Supply Chain Accounting
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5513387008 | Anthropic | Manager, Applied AI Architects Startups EMEA (New Business)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5499863008 | Anthropic | Policy Development, Technical AI Governance
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4530062005 | Glean | AI transformation Lead
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765705005 | Glean | Manager, AIOL (Automotive & Manufacturing)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765701005 | Glean | Manager, AIOL (Financial Services)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765703005 | Glean | Manager, AIOL (Healthcare & Life Sciences)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765704005 | Glean | Manager, AIOL (Retail & CPG)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765706005 | Glean | Manager, AIOL (Tech, Media & Telecom)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765525005 | Glean | Solutions Engineer, Canada
+- [ ] https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507 | ElevenLabs | Product Marketing - Agents
+- [ ] https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512 | Cohere | Engineering Manager, FDE Agentic Platform
+- [ ] https://jobs.ashbyhq.com/cohere/0419fd73-4f3d-4e5e-bb19-95f43b5f65c6 | Cohere | Engineering Manager, Agentic Platform
+- [ ] https://helsing.ai/jobs/5083221101?gh_jid=5083221101 | Helsing | Product Manager – Integrated Mission Systems
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8237073003?gh_jid=8237073003 | Celonis | Associate (AI) Solution Consultant (France) - Orbit Program
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003 | Celonis | Associate Applied (AI) Value Engineer (France) - Orbit Program
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003 | Celonis | Forward Deployed Engineer - CPG & Retail
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8237604003?gh_jid=8237604003 | Celonis | Senior Pre-Sales & Solution Engineer - CPG & Retail
+- [ ] https://jobs.ashbyhq.com/n8n/00cff9dc-f7fc-4f71-836f-ce68acf5fb71 | n8n | Strategic Account Executive (French Speaking)
+- [ ] https://careers.hellofresh.com/global/en/job/8486485?gh_jid=8486485 | HelloFresh | Automation Technician
+- [ ] https://careers.hellofresh.com/global/en/job/8500980?gh_jid=8500980 | HelloFresh | Maintenance Technician I 
+- [ ] https://careers.hellofresh.com/global/en/job/8500952?gh_jid=8500952 | HelloFresh | Maintenance Technician III
+- [ ] https://careers.hellofresh.com/global/en/job/8497881?gh_jid=8497881 | HelloFresh | Maintenance Technician  (Tech II)
+- [ ] https://careers.hellofresh.com/global/en/job/8499509?gh_jid=8499509 | HelloFresh | Marketing Manager - Paid Creative Strategy
+- [ ] https://careers.hellofresh.com/global/en/job/8498151?gh_jid=8498151 | HelloFresh |   Operational Excellence and Transformation Lead
+- [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
+- [ ] https://careers.hellofresh.com/global/en/job/8443776?gh_jid=8443776 | HelloFresh | [US DC] Associate Director, Automation Engineering and Strategic Design
+- [ ] https://n26.com/en-eu/careers/positions/8455968?gh_jid=8455968 | N26 | Head of Cloud & AI Risk
+- [ ] https://sumup.com/careers/positions/8992327002?gh_jid=8992327002 | SumUp | Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti
+- [ ] https://sumup.com/careers/positions/8370126002?gh_jid=8370126002 | SumUp | Commercial(e) terrain indépendant(e) – SumUp Freelance 
+- [ ] https://sumup.com/careers/positions/8992962002?gh_jid=8992962002 | SumUp |  Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant
+- [ ] https://sumup.com/careers/positions/8947064002?gh_jid=8947064002 | SumUp | Conseiller(ère) commercial(e) terrain expérimenté(e) - Indépendant 
+- [ ] https://sumup.com/careers/positions/8911574002?gh_jid=8911574002 | SumUp | Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant/freelance
+- [ ] https://sumup.com/careers/positions/8992974002?gh_jid=8992974002 | SumUp |  Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant
+- [ ] https://job-boards.eu.greenhouse.io/amplemarket/jobs/4645796101 | Amplemarket | Solutions Engineer
+- [ ] https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264 | Perplexity | Sovereign AI Lead, Europe & UK
+- [ ] https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a | Perplexity | AI Partnerships Lead
+- [ ] https://jobs.lever.co/pigment/698e8394-d162-49b1-8a5b-8970ab391153 | Pigment | BDR  Benelux  (Dutch or Flemish Speaking)
+- [ ] https://jobs.ashbyhq.com/inngest/eb74a6b6-03fa-44f0-9741-34fbc926a2ec | Inngest | Solutions Architect
+- [ ] https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e | Palantir | Forward Deployed Software Engineer - Commercial
+- [ ] https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d | Palantir | Forward Deployed Software Engineer, New Grad - Commercial
+- [ ] https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878 | Palantir | Full Stack Software Engineer - Sovereign AI Platform
+
 ## Procesadas
