@@ -3856,4 +3856,84 @@
 - [ ] https://jobs.lever.co/pigment/88f179ca-b73b-4143-8d06-ed47300b53d7 | Pigment | Senior Product Manager (DataFetch)
 - [ ] https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9 | Supabase | Platform Engineer - Database 
 
+- [ ] https://jobs.ashbyhq.com/Deepgram/c39c4b08-4291-4124-81d0-60ff252adde0 | Deepgram | Research Staff, Voice AI Foundations
+- [ ] https://jobs.ashbyhq.com/Deepgram/9a030b32-d671-43e0-a221-4653bb73ba29 | Deepgram | ML Ops/Infrastructure Engineer, Frontier Research
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8501626 | Intercom | Senior AI Deployment Consultant
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8416797 | Intercom | Senior Forward Deployed Data Scientist
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8512278 | Intercom | Senior Solutions Engineer
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8511092 | Intercom | Staff Forward Deployed Engineer
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8511089 | Intercom | Staff Forward Deployed Engineer 
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8508873 | Intercom | Staff Forward Deployed Product Manager
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8437896 | Intercom | Staff Forward Deployed Product Manager 
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4766971005 | Glean | CA Industrial Trainee
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765705005 | Glean | Manager, AI Outcomes Leads (Automotive & Manufacturing)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765701005 | Glean | Manager, AI Outcomes Leads (Financial Services)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765703005 | Glean | Manager, AI Outcomes Leads (Healthcare & Life Sciences)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765704005 | Glean | Manager, AI Outcomes Leads (Retail & CPG)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765706005 | Glean | Manager, AI Outcomes Leads (Tech, Media & Telecom)
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4765525005 | Glean | Solutions Engineer, Canada
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4530062005 | Glean | Technical Product Lead, AI Transformation (PDLC)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507447008 | Anthropic | Applied AI Architect, Cyber
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515203008 | Anthropic | Applied AI Architect, Cyber Partnerships
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5507949008 | Anthropic | Applied AI Architect,Cybersecurity
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5472099008 | Anthropic | Applied AI Architect, Financial Institutions (FSI)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5345085008 | Anthropic | Applied AI Architect, Healthcare & Life Sciences
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5502013008 | Anthropic | Applied AI Architect, Industries
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515594008 | Anthropic | Applied AI Architect, Public Sector (National Laboratories)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | Anthropic | Associate Applied AI, Rotational Program
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5517985008 | Anthropic | Commercial Counsel, Forward Deployed Engineering (FDE)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5515771008 | Anthropic | Finance Systems Integration Engineer
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5510700008 | Anthropic | Infrastructure Supply Chain Accounting
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5513387008 | Anthropic | Manager, Applied AI Architects Startups EMEA (New Business)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5468890008 | Anthropic | Manager of Applied AI Architecture, FSI
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5499863008 | Anthropic | Policy Development, Technical AI Governance
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5514581008 | Anthropic | Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms
+- [ ] https://jobs.ashbyhq.com/Sierra/8fefc30e-d5f8-4246-a252-cdeb9e6c9405 | Sierra | Marketing Manager, Spain
+- [ ] https://jobs.ashbyhq.com/n8n/00cff9dc-f7fc-4f71-836f-ce68acf5fb71 | n8n | Strategic Account Executive (French Speaking)
+- [ ] https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d | Cohere | Forward Deployed Engineer, Agentic Platform Japan
+- [ ] https://jobs.ashbyhq.com/cohere/dce2cef0-07cf-494a-b2ae-4270f6de6512 | Cohere | Engineering Manager, FDE Agentic Platform
+- [ ] https://jobs.ashbyhq.com/cohere/0419fd73-4f3d-4e5e-bb19-95f43b5f65c6 | Cohere | Engineering Manager, AI Products
+- [ ] https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034 | Cohere | Senior Associate, Corporate Affairs Events
+- [ ] https://helsing.ai/jobs/5082081101?gh_jid=5082081101 | Helsing | AI Research Engineer - Space
+- [ ] https://helsing.ai/jobs/5083221101?gh_jid=5083221101 | Helsing | Product Manager – Integrated Mission Systems
+- [ ] https://n26.com/en-eu/careers/positions/8455968?gh_jid=8455968 | N26 | Head of Cloud & AI Risk
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8237073003?gh_jid=8237073003 | Celonis | Associate (AI) Solution Consultant (France) - Orbit Program
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003 | Celonis | Associate Applied (AI) Value Engineer (France) - Orbit Program
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003 | Celonis | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8237605003?gh_jid=8237605003 | Celonis | Forward Deployed Engineer - CPG & Retail
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240746003?gh_jid=8240746003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Public Sector
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003 | Celonis | Senior Management & Technology Consultant (AI-focus) - Public Sector
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8237604003?gh_jid=8237604003 | Celonis | Senior Pre-Sales & Solution Engineer - CPG & Retail
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003 | Celonis | Senior Process Intelligence & AI Transformation Consultant - Public Sector
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003 | Celonis |  Working Student - Query Engine / Database Systems
+- [ ] https://careers.hellofresh.com/global/en/job/8486485?gh_jid=8486485 | HelloFresh | Automation Technician
+- [ ] https://careers.hellofresh.com/global/en/job/8506327?gh_jid=8506327 | HelloFresh | Director of Engineering, Supply Chain Technology (all genders)
+- [ ] https://careers.hellofresh.com/global/en/job/8509471?gh_jid=8509471 | HelloFresh | Kitchen Associate
+- [ ] https://careers.hellofresh.com/global/en/job/8495434?gh_jid=8495434 | HelloFresh | Maintenance Technician I 
+- [ ] https://careers.hellofresh.com/global/en/job/8500952?gh_jid=8500952 | HelloFresh | Maintenance Technician III
+- [ ] https://careers.hellofresh.com/global/en/job/8497881?gh_jid=8497881 | HelloFresh | Maintenance Technician  (Tech II)
+- [ ] https://careers.hellofresh.com/global/en/job/8499509?gh_jid=8499509 | HelloFresh | Marketing Manager - Paid Creative Strategy
+- [ ] https://careers.hellofresh.com/global/en/job/8498151?gh_jid=8498151 | HelloFresh |   Operational Excellence and Transformation Lead
+- [ ] https://careers.hellofresh.com/global/en/job/8437714?gh_jid=8437714 | HelloFresh | Paid Social Lead (all genders)
+- [ ] https://careers.hellofresh.com/global/en/job/8431101?gh_jid=8431101 | HelloFresh | Product Manager, Commercial Strategy and Campaign Management (all genders)
+- [ ] https://careers.hellofresh.com/global/en/job/8509204?gh_jid=8509204 | HelloFresh | Seasonal Fulfillment Associate
+- [ ] https://careers.hellofresh.com/global/en/job/8443776?gh_jid=8443776 | HelloFresh | [US DC] Associate Director, Automation Engineering and Strategic Design
+- [ ] https://sumup.com/careers/positions/8963368002?gh_jid=8963368002 | SumUp | Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti
+- [ ] https://sumup.com/careers/positions/8370126002?gh_jid=8370126002 | SumUp | Commercial(e) terrain indépendant(e) – SumUp Freelance 
+- [ ] https://sumup.com/careers/positions/8992962002?gh_jid=8992962002 | SumUp |  Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant
+- [ ] https://sumup.com/careers/positions/8947064002?gh_jid=8947064002 | SumUp | Conseiller(ère) commercial(e) terrain expérimenté(e) - Indépendant 
+- [ ] https://sumup.com/careers/positions/8911574002?gh_jid=8911574002 | SumUp | Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant/freelance
+- [ ] https://sumup.com/careers/positions/8992974002?gh_jid=8992974002 | SumUp |  Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant
+- [ ] https://job-boards.greenhouse.io/isomorphiclabs/jobs/6293075004 | Isomorphic Labs | Associate Director, Quality Assurance (Global Regulatory Affairs & Strategy), Cambridge, MA
+- [ ] https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101 | PhysicsX | Domain Product Manager - Agentic 
+- [ ] https://jobs.ashbyhq.com/Perplexity/f047cb7c-f736-45fd-90fe-731ab61a8264 | Perplexity | Sovereign AI Lead, Europe & UK
+- [ ] https://jobs.ashbyhq.com/Perplexity/72fffe1a-8425-451a-a630-8671eb2a4a3a | Perplexity | AI Partnerships Lead
+- [ ] https://jobs.ashbyhq.com/claylabs/6b17834a-f98b-47e7-a87a-303a705b6618 | Clay Labs | GTM Engineer - Systems and Infrastructure
+- [ ] https://job-boards.eu.greenhouse.io/amplemarket/jobs/4645796101 | Amplemarket | Solutions Engineer
+- [ ] https://jobs.ashbyhq.com/inngest/eb74a6b6-03fa-44f0-9741-34fbc926a2ec | Inngest | Solutions Architect
+- [ ] https://jobs.lever.co/pigment/698e8394-d162-49b1-8a5b-8970ab391153 | Pigment | BDR  Benelux  (Dutch or Flemish Speaking)
+- [ ] https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e | Palantir | Forward Deployed Software Engineer - Commercial
+- [ ] https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d | Palantir | Forward Deployed Software Engineer, New Grad - Commercial
+- [ ] https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878 | Palantir | Full Stack Software Engineer - Sovereign AI Platform
+
 ## Procesadas
