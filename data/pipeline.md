@@ -3936,4 +3936,16 @@
 - [ ] https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d | Palantir | Forward Deployed Software Engineer, New Grad - Commercial
 - [ ] https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878 | Palantir | Full Stack Software Engineer - Sovereign AI Platform
 
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8508889 | Intercom | Senior Forward Deployed Data Scientist
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8511095 | Intercom | Staff Forward Deployed Engineer
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8508884 | Intercom | Staff Forward Deployed Product Manager 
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5516474008 | Anthropic | Legal Program Manager, AI Model Development
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8243581003?gh_jid=8243581003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8243583003?gh_jid=8243583003 | Celonis | Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr
+- [ ] https://careers.hellofresh.com/global/en/job/8500980?gh_jid=8500980 | HelloFresh | Maintenance Technician I 
+- [ ] https://careers.hellofresh.com/global/en/job/8509344?gh_jid=8509344 | HelloFresh | Seasonal Fulfillment Associate
+- [ ] https://sumup.com/careers/positions/8963358002?gh_jid=8963358002 | SumUp | Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti
+- [ ] https://sumup.com/careers/positions/8911577002?gh_jid=8911577002 | SumUp |  Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant
+- [ ] https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2 | Perplexity | AI Insights Lead
+
 ## Procesadas
