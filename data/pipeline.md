@@ -3948,4 +3948,18 @@
 - [ ] https://sumup.com/careers/positions/8911577002?gh_jid=8911577002 | SumUp |  Conseiller(ère) commercial(e) terrain expérimenté(e) indépendant
 - [ ] https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2 | Perplexity | AI Insights Lead
 
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8511122 | Intercom | Staff Forward Deployed Engineer
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/8437871 | Intercom | Staff Forward Deployed Product Manager 
+- [ ] https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776 | n8n | Senior Customer Success Manager - French speaking (Remote)
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8243582003?gh_jid=8243582003 | Celonis | Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/8243584003?gh_jid=8243584003 | Celonis | Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr
+- [ ] https://careers.hellofresh.com/global/en/job/8517754?gh_jid=8517754 | HelloFresh | Maintenance Technician II 
+- [ ] https://careers.hellofresh.com/global/en/job/8509170?gh_jid=8509170 | HelloFresh | Seasonal Fulfillment Associate
+- [ ] https://careers.hellofresh.com/global/en/job/8432971?gh_jid=8432971 | HelloFresh | Staff Service Designer, Fulfillment (f/m/x)
+- [ ] https://sumup.com/careers/positions/8963347002?gh_jid=8963347002 | SumUp | Agente di commercio / Procacciatore (P. IVA) – Settore pagamenti
+- [ ] https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b | Photoroom | Senior Product Manager, Growth Onboarding
+- [ ] https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c | Photoroom | Senior Product Manager, Self-Serve API
+- [ ] https://jobs.ashbyhq.com/photoroom/73bf92ec-317c-4fb1-b964-1465958d9fc6 | Photoroom | Staff Product Manager, Agentic Experience
+- [ ] https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725 | Perplexity | Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)
+
 ## Procesadas
